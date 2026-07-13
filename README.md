@@ -23,7 +23,7 @@ A beginner-friendly graphical calculator application built with Python and tkint
 1. Open **Command Prompt** (press `Win + R`, type `cmd`, press Enter)
 2. Navigate to the project folder:
    ```
-   cd d:\Alex\IT\projects\Kilo
+   cd your_path
    ```
 3. Run the calculator:
    ```
